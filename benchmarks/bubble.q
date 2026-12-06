@@ -12,10 +12,6 @@ proc start=
 				if data[i]>data[i+1] then
 					swapped:=1
 					swap(data[i], data[i+1])
-!					t:=data[i]
-!					data[i]:=data[i+1]
-!					data[i+1]:=t
-
 				fi
 			od
 		until not swapped
