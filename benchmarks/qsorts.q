@@ -1,17 +1,13 @@
 const size=1000'000
 
-!const size=100
-
-
 proc main=
 	data:=getdata(size)
 
 	println data.len
 
-	to 1 do
-		sdata ::=data
-		isort(sdata)
-	end
+	sdata ::=data
+	isort(sdata)
+
 
 	println data[1..5],"...",data[$-4..$]
 	println sdata[1..5],"...",sdata[$-4..$]
