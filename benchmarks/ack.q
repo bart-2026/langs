@@ -9,8 +9,6 @@ func ack(m,n)=
 end
 
 proc main=
-!	to 3 do
-		a:=ack(3,10)
-!	od
+    a:=ack(3,10)
 	println =a
 end
