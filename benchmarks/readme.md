@@ -1,4 +1,4 @@
-Some small interpreter benchmarks in three languages:
+Some simple interpreter benchmarks in three languages:
 
 * Python
 * Lua
