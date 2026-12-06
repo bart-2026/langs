@@ -120,16 +120,10 @@ proc main=
 	for i,x in b2 do
 		b[i]::=x
 	od
-!	b::=copy(b2)
 	offsetMomentum()
-!	println energy():".9"
 	println energy()
-!	n:=5 million
-!	n:=1 million
 	n:=200'000
-!	n:=1
 	for i := 1 to n do advance(0.01) od
-!	println energy():".9"
 	println energy()
 end
 
