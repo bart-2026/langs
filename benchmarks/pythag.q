@@ -12,6 +12,6 @@ for a:=1 to n do
 	od
 od
 
-cpl "Count=",count
+println "Count=",count
 
 end
