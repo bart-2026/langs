@@ -12,9 +12,7 @@ end
 func A(k, x1, x2, x3, x4, x5)=
 	if k<=0 then
 		return callbd(x4)+callbd(x5)
-!		return callbd(x4)+x5.f()
 	else
-!		return callbd(bd(B,k,x1,x2,x3,x4,x5))
 		return B(bd(B,k,x1,x2,x3,x4,x5))
 	fi
 end
@@ -22,7 +20,6 @@ end
 func callbd(xx)=
 	f:=xx.f
 	f(xx)
-!	xx.f()
 end
 
 fun zero(d) = 0
@@ -40,4 +37,4 @@ to 500 do
 	od
 od
 
-cpl x
+println x
