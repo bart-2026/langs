@@ -1,41 +1,22 @@
 const size=1000'000
 
-!const size=100
-
-
 proc main=
 	data:=getdata(size)
 
-!	DATA::=(0:10,9,8,7,6,5,4,3,2,1)
-
 	println data.len
-tt:=clock()
 
-!	data:=bubblem_sort(data)
-!	bubble_sort(data)
-!	bubble2_sort(data)
-!	sinsertion_sort(data)
-!	sselect_sort(data)
-
-
-	to 1 do
-		sdata ::=data
-		isort(sdata)
-	end
-
-tt:=clock()-tt
-cpl tt
+	sdata ::=data
+	isort(sdata)
 
 	println data[1..5],"...",data[$-4..$]
 	println sdata[1..5],"...",sdata[$-4..$]
-	println sdata.len
+
 
 end
 
 func getdata(size)=
 	data:=new(list,size)
 	for i:=1 to size do
-!		data[i]:=size-i+1
 		data[i]:=(size-i+1) ixor 654321
 	end
 	data
