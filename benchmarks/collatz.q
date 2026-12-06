@@ -2,7 +2,6 @@ proc main=
 	maxn:=0
 	maxsteps:=0
 
-!	for i to 10 million do
 	for i to 300'000 do
 		steps:=0
 		n:=i
