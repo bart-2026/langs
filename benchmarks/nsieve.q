@@ -23,4 +23,4 @@ println "Primes up to ",m,": ",count
 end
 
 nsieve(5 million)
-!nsieve(10000)
+
