@@ -30,8 +30,6 @@ for length:=1 to n do
 		key:=0
 		length2:=length+length
 		while key<=length2 do
-!			sum+:=binsearch(data,length,key)
-!			key+:=step
 			sum:=sum+binsearch(data,length,key)
 			key:=key+step
 		od
