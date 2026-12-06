@@ -9,20 +9,8 @@ enumdata opcodenames =
 	(kstop,		$),
 end
 
-record ins =
-	var opcode
-	var a, b, c
-end
-
 const mx = 90
 const mx1 = mx-1
-
-!macro r0=regs[0]
-!macro r1=regs[1]
-!macro r2=regs[2]
-!macro r3=regs[3]
-!macro r4=regs[4]
-!macro r5=regs[5]
 
 macro x=6
 macro n=1
@@ -33,7 +21,6 @@ macro d=5
 
 
 tabledata opsx, aax, bbx, ccx =
-!tabledata ops, aa, bb, cc =
 	(kmovi, x,	0,	0),
 	(kmovi,	n,	mx1,0),
 	(kmovi,	a,	0,	0),
@@ -55,7 +42,6 @@ end
 func runprog=
 	regs:=(0,)*10
 
-
 	ops:=opsx
 	aa:=aax
 	bb:=bbx
@@ -64,7 +50,6 @@ func runprog=
 	pc:=1
 
 	doswitch ops[pc]
-!	docase ops[pc]
 	when kmovi then
 		regs[aa[pc]]:=bb[pc]
 		++pc
@@ -106,13 +91,10 @@ func runprog=
 end
 
 proc main=
-!	int f
 
-!	to 100'000 do
 	to 40'000 do
 		f:=runprog()
 	end
 
 	println f
-	cpl
 end
