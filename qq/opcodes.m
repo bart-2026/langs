@@ -38,6 +38,12 @@ const o = coperator
 const y = cmaths
 const h = chost
 
+! This is stack-based. Top of stack is Z, below that is Y, and then X
+! Any mention of X/Y/Z means those are assumed to be popped from the stack
+! Assigning to Z' means a new value is pushed
+! Something like Z' := -Z notionally pops Z and pushes a new Z', in practice
+! Z is modified in-place
+
 global enumdata  [0:]ichar pclnames, [0:]byte pclopnd, [0:]u32 pclattrs =
     (knop = 0,  $,  0, '    '),   ! simple nop
     (kskip,     $,  0, '    '),   ! ignore on pcl listing
