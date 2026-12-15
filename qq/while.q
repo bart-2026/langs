@@ -1,5 +1,5 @@
 proc main=
-	int i:=0
+	i:=0
 
 	while i<300_000_000 do
 		++i
