@@ -1,4 +1,4 @@
-func ack(int m,n)int=
+func ack(m, n)=
     if m=0 then
         n+1
     elsif n=0 then
@@ -9,8 +9,6 @@ func ack(int m,n)int=
 end
 
 proc main=
-!	to 3 do
-		a:=ack(3,10)
-!	od
+	a:=ack(3,10)
 	println =a
 end
