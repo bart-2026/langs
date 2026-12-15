@@ -10,7 +10,7 @@ because they use the standard library which is Windows-oriented)
 * opcodes.m lists the bytecodes as defined in the source code of QQ, written in
   my 'M' systems language. The bytecode language is called 'PCL'
 
-* opcodes.m also shows 'pclrec', a struct that represents one byte instruction
+* opcodes.m also shows 'pclrec', a struct that represents one bytecode instruction
 
 There is also qq.c (note this is 80Kloc and 1.8MB), which is the QQ interpreter,
 written in my 'M' language, transpiled into C.
