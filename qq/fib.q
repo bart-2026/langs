@@ -1,4 +1,4 @@
-func fib(int n)int=
+func fib(n)=
 	if n<3 then
 		1
 	else 
