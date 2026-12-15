@@ -47,3 +47,5 @@ Probably simplest is "-gen" to get an idea of how the instructions work.
 a special composite instruction (these are listed in opcodes.m), but as presented they will give confusing output. (Because the transformation has to be done in situ without shifting things around.)
 
 "-no" turns off that acceleration. For JIT purposes those extended opcodes are probably not needed.
+
+(This acceleration improves performance by around 30% across a set of 40 benchmarks.)
